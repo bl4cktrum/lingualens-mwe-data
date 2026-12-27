@@ -1,78 +1,78 @@
 {
-  "version": "2026.12.20",
+  "version": "2026.12.27",
   "baseUrl": "https://cdn.jsdelivr.net/gh/bl4cktrum/lingualens-mwe-data@v2/bundles/",
   "bundles": {
     "en": {
-      "version": "2026.12.20",
+      "version": "2026.12.27",
       "entries": 36,
       "sizeBytes": 3910,
-      "sha256": "f5a82f6f8817f302cb7b52da92468df504ab32360d122e34eb97e64424230fb1"
+      "sha256": "339b3310998309e0d04bb636de9729ccdd069cb964e4ecfbe5429b3adaf863c6"
     },
     "de": {
-      "version": "2026.12.20",
+      "version": "2026.12.27",
       "entries": 24,
       "sizeBytes": 3060,
-      "sha256": "01b7cad71e3b6534839297ae794e4f9891c1af3f8e73500741131f02583d7d81"
+      "sha256": "0bbb35425a73a730cb9f4d0844db910b6d64b1a7b676a218023e1abecab655f4"
     },
     "es": {
-      "version": "2026.12.20",
+      "version": "2026.12.27",
       "entries": 14,
       "sizeBytes": 1621,
-      "sha256": "91d972134653c1795604343c4ed194b2da1f97fbd4ee80fd94dcd7c55ad3cb4d"
+      "sha256": "690594a77119b3542d42e3e29f6c4a99e7cc86b0ab8347156b9e6d591563bc34"
     },
     "fr": {
-      "version": "2026.12.20",
+      "version": "2026.12.27",
       "entries": 14,
       "sizeBytes": 1646,
-      "sha256": "c5517ce250e256653639dd9e9dbd0ef535062981e4e62bbd6c2b5f587c409232"
+      "sha256": "662f423e90baacd116802a1f6a64b692c769fd8f6c83e85e3a3ccf1c5ebe1ed8"
     },
     "tr": {
-      "version": "2026.12.20",
+      "version": "2026.12.27",
       "entries": 15,
       "sizeBytes": 1250,
-      "sha256": "17bcdcc71be484c95d8943a13318ff9ceb1ee6f435cdb0cb3bf558bf9c858d1e"
+      "sha256": "ed9225b9332a3be809a399aa7963ca7f0dae2cb0874d0a56d494f1fab212c479"
     },
     "nl": {
-      "version": "2026.12.20",
+      "version": "2026.12.27",
       "entries": 0,
       "sizeBytes": 231,
-      "sha256": "b7123eb9fdb3427575beb3e29effc8c5c43d2aba2713889ac30a665d0fdf5752"
+      "sha256": "7b30dfb73c2f6e286c4d3f196e9935650cb2fb1ca4c3d2b770905f815dea3966"
     },
     "fi": {
-      "version": "2026.12.20",
+      "version": "2026.12.27",
       "entries": 0,
       "sizeBytes": 125,
-      "sha256": "b5b6afdaecbab6bd7cea0b32ef7e4982d3f57b656bba7a8a6d9a269c37c5759d"
+      "sha256": "f3a8e12047c80e83da866dd8aaf2bad834587e11b407ceee281a30bdf9c1a797"
     },
     "it": {
-      "version": "2026.12.20",
+      "version": "2026.12.27",
       "entries": 0,
       "sizeBytes": 235,
-      "sha256": "49fce46616995e7f52a01e8df059f3aa0f058bf06121d9775d9207a6955be95b"
+      "sha256": "d907be3cd0653b26b63cdf712b44b21753c75f122b3c6d09e0c65450463735d0"
     },
     "pt": {
-      "version": "2026.12.20",
+      "version": "2026.12.27",
       "entries": 0,
       "sizeBytes": 232,
-      "sha256": "a121ba1e82363eca6c286f1d4c4bc90d9307ae25551d40869ea3575628dd823c"
+      "sha256": "efcd84576f550d176565126d5944657345b7d5b0c567b6473333dbcbe0054631"
     },
     "sv": {
-      "version": "2026.12.20",
+      "version": "2026.12.27",
       "entries": 0,
       "sizeBytes": 226,
-      "sha256": "29d6447d90ccc74216a1fce8697f5727265418f98508e939afb3fe660368c4d3"
+      "sha256": "3fae2551eb4eb607acf9bfc2786badf09b5dbc0476974b55c6fcdf1cc35aaeeb"
     },
     "ja": {
-      "version": "2026.12.20",
+      "version": "2026.12.27",
       "entries": 0,
       "sizeBytes": 125,
-      "sha256": "2352c222e8fd756a922294cce9b166da1958c374c73f24e546f2aa7dafade730"
+      "sha256": "cdae3389f2b5b1df9d62210c236f7034462afe3bdfba118983ed08234901e7fc"
     },
     "zh": {
-      "version": "2026.12.20",
+      "version": "2026.12.27",
       "entries": 0,
       "sizeBytes": 125,
-      "sha256": "ba1e997ae52c176e98acc5b68c1f8e0c2c873d03c7db57196d2bf5b7e60fea4d"
+      "sha256": "1083b1efd4e4e39abeae0b02b68f5f3667db0c610a1d08624cadc4523bd2ca50"
     }
   }
 }
